@@ -1,0 +1,5 @@
+nom = input("Nombre: ")
+ape = input("Apellido: ")
+sec = input("Código-sección: ")
+sed = input("Sede: ")
+print(f"\nUsuario: {nom} {ape} | Sección: {sec} | Sede: {sed}")
